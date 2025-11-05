@@ -1,0 +1,18 @@
+region	product	amount
+North	Laptop	50000
+South	Smartphone	25000
+East	Tablet	15000
+West	Laptop	55000
+North	Smartphone	23000
+South	Camera	45000
+East	Laptop	48000
+West	Smartphone	27000
+North	Tablet	16000
+South	Laptop	52000
+East	Smartphone	24000
+West	Tablet	14000
+North	Camera	50000
+South	Tablet	18000
+East	Camera	47000
+West	Smartphone	26000
+

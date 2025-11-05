@@ -1,0 +1,73 @@
+[
+  {
+    "product_id": 1,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 45000,
+    "brand": "Dell"
+  },
+  {
+    "product_id": 2,
+    "name": "Smartphone",
+    "category": "Electronics",
+    "price": 25000,
+    "brand": "Samsung"
+  },
+  {
+    "product_id": 3,
+    "name": "Headphones",
+    "category": "Electronics",
+    "price": 3500,
+    "brand": "Sony"
+  },
+  {
+    "product_id": 4,
+    "name": "T-Shirt",
+    "category": "Clothing",
+    "price": 899,
+    "brand": "Nike"
+  },
+  {
+    "product_id": 5,
+    "name": "Gaming Console",
+    "category": "Electronics",
+    "price": 35000,
+    "brand": "PlayStation"
+  },
+  {
+    "product_id": 6,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 12000,
+    "brand": "Apple"
+  },
+  {
+    "product_id": 7,
+    "name": "Jeans",
+    "category": "Clothing",
+    "price": 1999,
+    "brand": "Levi's"
+  },
+  {
+    "product_id": 8,
+    "name": "Tablet",
+    "category": "Electronics",
+    "price": 15000,
+    "brand": "iPad"
+  },
+  {
+    "product_id": 9,
+    "name": "Camera",
+    "category": "Electronics",
+    "price": 50000,
+    "brand": "Canon"
+  },
+  {
+    "product_id": 10,
+    "name": "Shoes",
+    "category": "Clothing",
+    "price": 2999,
+    "brand": "Adidas"
+  }
+]
+

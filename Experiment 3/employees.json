@@ -1,0 +1,13 @@
+[
+  {"name": "John", "department": "IT", "salary": 60000},
+  {"name": "Alice", "department": "HR", "salary": 50000},
+  {"name": "Bob", "department": "IT", "salary": 70000},
+  {"name": "Carol", "department": "Finance", "salary": 65000},
+  {"name": "David", "department": "HR", "salary": 55000},
+  {"name": "Eva", "department": "IT", "salary": 75000},
+  {"name": "Frank", "department": "Finance", "salary": 60000},
+  {"name": "Grace", "department": "Marketing", "salary": 58000},
+  {"name": "Henry", "department": "IT", "salary": 80000},
+  {"name": "Ivy", "department": "Marketing", "salary": 55000}
+]
+

@@ -1,0 +1,16 @@
+The Matrix,Movie,1999,8.7
+Inception,Movie,2010,8.8
+Breaking Bad,TV Show,2008,9.5
+Stranger Things,TV Show,2016,8.7
+Parasite,Movie,2019,8.6
+Game of Thrones,TV Show,2011,9.3
+The Dark Knight,Movie,2008,9.0
+Money Heist,TV Show,2017,8.2
+Interstellar,Movie,2014,8.6
+The Crown,TV Show,2016,8.7
+Squid Game,TV Show,2021,8.1
+The Shawshank Redemption,Movie,1994,9.3
+Friends,TV Show,1994,8.9
+Pulp Fiction,Movie,1994,8.9
+The Office,TV Show,2005,8.9
+

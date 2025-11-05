@@ -1,0 +1,11 @@
+Electronics	Laptop	50000
+Electronics	Smartphone	25000
+Clothing	T-Shirt	899
+Electronics	Tablet	15000
+Clothing	Jeans	1999
+Electronics	Camera	45000
+Clothing	Shoes	2999
+Electronics	Headphones	3500
+Clothing	Jacket	3999
+Electronics	Smartwatch	12000
+
